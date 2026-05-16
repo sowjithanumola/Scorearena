@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🏏 ScoreArena - Premium Cricket Scorer
 
-# Run and deploy your AI Studio app
+A sleek, modern, and highly interactive cricket scoring web application designed to track local matches, squad limits, custom overs, and detailed individual live stats flawlessly.
 
-This contains everything you need to run your app locally.
+Developed with a premium glassmorphic UI, fluid animations, and real-time state synchronization.
 
-View your app in AI Studio: https://ai.studio/apps/baac8782-48f6-4f27-bffd-73656b0a873a
+✨ Features
 
-## Run Locally
+Match Configuration: Dynamic team naming, customizable over limits, and squad/player configurations.
 
-**Prerequisites:**  Node.js
+Two-Step Toss Simulation: Record who won the toss and distinctively choose whether they elected to BAT or BOWL with full state handling.
 
+Live Scorer Dashboard: - Real-time score tracking (Runs / Wickets) and dynamic Over progress calculation (Over.Ball).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Automatically calculated Live Run Rate (CRR).
+
+Individual strike tracking (Striker vs. Non-Striker markers *).
+
+Dynamic Timeline: Visually rich over-by-over ball delivery ticker tracker (e.g., displaying 1, 4, 6, Wd, Nb, W).
+
+Smart Wicket Handler: Instant overlay modal capturing subsequent incoming batter entries to maintain continuous match flow.
+
+Dynamic Favicon: Self-injecting browser tab icon (🏆) and active head page titles.
+
+🚀 Tech Ticker Stack
+
+Framework: React.js
+
+Styling: Tailwind CSS (Custom Backdrop Blur, Glassmorphic architecture)
+
+Icons: Lucide React
+
+Animations: Framer Motion (AnimatePresence smooth view transitions)
+
