@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39ff14;
+  --color-electric-blue: #00ffff;
+  --color-stadium-dark: #0f172a;
+}
+
+body {
+  @apply bg-stadium-dark text-white font-sans;
+}
